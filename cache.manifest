@@ -12,9 +12,9 @@ src/misc.js
 src/thread.js
 src/userland.js
 src/worker.js
-ps4/afterglow.js
-ps4/impl.js
-ps4/payload.bin
+src/ps4/afterglow.js
+src/ps4/impl.js
+src/ps4/payload.bin
 
 NETWORK:
 *
