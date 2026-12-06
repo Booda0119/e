@@ -668,7 +668,7 @@ async function kernel_main() {
 	
 	
 
-    notify('AJZA ALHASB !! Enjoy your time');
+    
 
     await post_jailbreak();
   }
